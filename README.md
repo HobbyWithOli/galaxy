@@ -8,6 +8,8 @@ Open `index.html` from any web server. There is no build step.
 |---|---|
 | `data.js` | Factions, world types, named systems, the seeded generator |
 | `campaign.js` | Which systems are in play, what they are worth, warp routes, faction looks |
+| `anomaly.js` | Anomalies: what they are, where they appear, what they pay and what goes wrong. The numbers are in one table at the top |
+| `omens.js` | How each anomaly is drawn |
 | `rules.js` | The campaign rules. No screen or network code |
 | `play.js` | The campaign's screens |
 | `net.js` | Saving: Firebase when served from GitHub Pages, otherwise this browser |
